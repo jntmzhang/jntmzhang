@@ -94,6 +94,9 @@
 
       <rect x="322" y="0" width="104" height="26" rx="7" fill="#1e293b" fill-opacity="0.8" stroke="#475569" stroke-opacity="0.4"/>
       <text x="374" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#c084fc">React + Vite</text>
+
+      <rect x="436" y="0" width="106" height="26" rx="7" fill="#1e293b" fill-opacity="0.8" stroke="#475569" stroke-opacity="0.4"/>
+      <text x="489" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#fde68a">Agent Skills</text>
     </g>
 
     <!-- Right-side Floating Terminal Card -->
@@ -104,19 +107,22 @@
       <text x="16" y="21" class="mono" font-size="11.5" fill="#38bdf8">&gt;_ shipped-projects</text>
       <text x="394" y="21" text-anchor="end" class="mono" font-size="11" fill="#64748b">v2026</text>
 
-      <text x="18" y="62" class="mono" font-size="12.5" fill="#94a3b8">$ ls ./featured --status</text>
+      <text x="18" y="60" class="mono" font-size="12" fill="#94a3b8">$ ls ./open-source --featured</text>
 
-      <text x="18" y="94" class="mono" font-size="13" fill="#34d399">✔ devsweep</text>
-      <text x="156" y="94" class="mono" font-size="12.5" fill="#cbd5e1">Polyglot disk cleaner CLI</text>
+      <text x="18" y="88" class="mono" font-size="12.5" fill="#34d399">✔ devsweep</text>
+      <text x="156" y="88" class="mono" font-size="12" fill="#cbd5e1">Polyglot disk cleaner CLI</text>
 
-      <text x="18" y="122" class="mono" font-size="13" fill="#38bdf8">✔ cleanclip-md</text>
-      <text x="156" y="122" class="mono" font-size="12.5" fill="#cbd5e1">Web -&gt; Clean Markdown MV3</text>
+      <text x="18" y="114" class="mono" font-size="12.5" fill="#38bdf8">✔ cleanclip-md</text>
+      <text x="156" y="114" class="mono" font-size="12" fill="#cbd5e1">Web -&gt; Clean Markdown MV3</text>
 
-      <text x="18" y="150" class="mono" font-size="13" fill="#c084fc">✔ devsnap</text>
-      <text x="156" y="150" class="mono" font-size="12.5" fill="#cbd5e1">4K Canvas code &amp; cover app</text>
+      <text x="18" y="140" class="mono" font-size="12.5" fill="#c084fc">✔ devsnap</text>
+      <text x="156" y="140" class="mono" font-size="12" fill="#cbd5e1">4K Canvas code &amp; cover app</text>
 
-      <text x="18" y="182" class="mono" font-size="12.5" fill="#64748b">$ ready_to_collaborate</text>
-      <rect class="cursor" x="188" y="170" width="8" height="15" rx="1.5" fill="#38bdf8"/>
+      <text x="18" y="166" class="mono" font-size="12.5" fill="#fbbf24">✔ ai-skills</text>
+      <text x="156" y="166" class="mono" font-size="12" fill="#cbd5e1">Universal SKILL.md suite</text>
+
+      <text x="18" y="191" class="mono" font-size="12" fill="#64748b">$ status: shipping</text>
+      <rect class="cursor" x="154" y="179" width="8" height="14" rx="1.5" fill="#38bdf8"/>
     </g>
   </g>
 
