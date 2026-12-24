@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 215" width="100%" role="img" aria-label="DevSnap web studio card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1221"/>
+      <stop offset="100%" stop-color="#1d1333"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="577" height="212" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Icon Box -->
+  <rect x="24" y="26" width="42" height="42" rx="10" fill="#a855f7" fill-opacity="0.15" stroke="#c084fc" stroke-opacity="0.45"/>
+  <text x="45" y="53" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#e879f9">&lt;/&gt;</text>
+
+  <!-- Title & Category Pill -->
+  <text x="80" y="46" class="sans" font-size="20" font-weight="800" fill="#f8fafc">devsnap</text>
+  <text x="80" y="65" class="mono" font-size="11.5" fill="#64748b">jntmzhang/devsnap</text>
+
+  <rect x="416" y="28" width="140" height="24" rx="12" fill="#a855f7" fill-opacity="0.15" stroke="#c084fc" stroke-opacity="0.38"/>
+  <text x="486" y="44" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#e9d5ff">LIVE WEB STUDIO</text>
+
+  <!-- Description -->
+  <text x="24" y="104" class="sans" font-size="13.5" fill="#cbd5e1">Zero-backend browser studio for 4K Retina code cards &amp; GitHub social banners.</text>
+  <text x="24" y="126" class="sans" font-size="13.5" fill="#94a3b8">Custom 60fps HiDPI Canvas 2D engine with Git diff (+/-) glow &amp; URL hash sharing.</text>
+
+  <!-- Highlight Metric -->
+  <text x="24" y="156" class="mono" font-size="11.5" fill="#e879f9">🖼️ 1x/2x/3x 4K PNG  •  🟩 Diff &amp; line spotlights  •  🚀 GitHub Pages live</text>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(24, 173)">
+    <rect x="0" y="0" width="72" height="22" rx="6" fill="#1e293b"/>
+    <text x="36" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">React 19</text>
+
+    <rect x="80" y="0" width="84" height="22" rx="6" fill="#1e293b"/>
+    <text x="122" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#f0abfc">Canvas 2D</text>
+
+    <rect x="172" y="0" width="52" height="22" rx="6" fill="#1e293b"/>
+    <text x="198" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#fde047">Vite</text>
+
+    <rect x="232" y="0" width="96" height="22" rx="6" fill="#1e293b"/>
+    <text x="280" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">GitHub Pages</text>
+
+    <text x="532" y="15" text-anchor="end" class="mono" font-size="11" fill="#64748b">MIT →</text>
+  </g>
+</svg>
