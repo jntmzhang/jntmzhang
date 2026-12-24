@@ -1,50 +1,24 @@
-<div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Developer Portfolio Hero Banner" />
+[![jntmzhang · AI and computational imaging at USST](./assets/hero-banner.svg)](https://github.com/jntmzhang/OptiLab)
 
-  <br />
-  <br />
+**English** · [简体中文](./README.zh-CN.md)
 
-  <p>
-    <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <a href="https://github.com/jntmzhang/devsweep">🧹 devsweep CLI</a> ·
-    <a href="https://github.com/jntmzhang/cleanclip-md">✂️ CleanClip MD</a> ·
-    <a href="https://jntmzhang.github.io/devsnap/">📸 DevSnap Live Studio</a> ·
-    <a href="https://github.com/jntmzhang/ai-skills">🧠 AI Skills Suite</a>
-  </p>
-</div>
+I study **Artificial Intelligence** in the Gezhi Innovation Class at the University of Shanghai for Science and Technology (USST). I’m interested in how the optics of a camera shape what a vision model can learn.
 
----
+## On my workbench · OptiLab
 
-### 🚀 Featured Open-Source Suite
+What happens to a point of light when you halve the aperture diameter? In an ideal lens, the first dark ring moves twice as far from the center. Try it in the browser, then check the result with a NumPy Fourier transform.
 
-<p align="center">
-  <a href="https://github.com/jntmzhang/devsweep">
-    <img src="./assets/card-devsweep.svg" width="49%" alt="devsweep — Polyglot Disk Space Cleaner CLI" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/jntmzhang/cleanclip-md">
-    <img src="./assets/card-cleanclip.svg" width="49%" alt="CleanClip MD — Manifest V3 Web to Markdown Clipper" />
-  </a>
-</p>
+[![OptiLab interactive diffraction experiment](https://raw.githubusercontent.com/jntmzhang/OptiLab/main/docs/preview.png)](https://jntmzhang.github.io/OptiLab/)
 
-<p align="center">
-  <a href="https://github.com/jntmzhang/devsnap">
-    <img src="./assets/card-devsnap.svg" width="49%" alt="DevSnap — 4K Canvas Code Snapshot &amp; Cover Studio" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/jntmzhang/ai-skills">
-    <img src="./assets/card-aiskills.svg" width="49%" alt="ai-skills — Universal SKILL.md Suite for Coding Agents" />
-  </a>
-</p>
+[Open the lab](https://jntmzhang.github.io/OptiLab/) · [Read the model and run the checks](https://github.com/jntmzhang/OptiLab#model)
 
----
+## Tools I build
 
-### 🧩 Architecture & Quick Try
+| Project | What you can try |
+| --- | --- |
+| [CleanClip MD](https://github.com/jntmzhang/cleanclip-md) | Turn a web page into Markdown or copy one code block into DevSnap. |
+| [DevSnap](https://github.com/jntmzhang/devsnap) | [Design a code card](https://jntmzhang.github.io/devsnap/) and export a transparent PNG. |
+| [DevSweep](https://github.com/jntmzhang/devsweep) | Inspect build folders in a terminal and preview a cleanup with `--dry-run`. |
+| [AI Skills](https://github.com/jntmzhang/ai-skills) | Check a repository before release and install coding skills with local edit protection. |
 
-| Project | Category | Key Engineering Highlights | Try / Explore |
-| :--- | :--- | :--- | :--- |
-| **[devsweep](https://github.com/jntmzhang/devsweep)** | CLI + Node ESM SDK | Bounded-concurrency scanner, sibling build-marker verification (zero false positives), project inactivity tiers & `--dry-run` safety locks | `npx devsweep --list` |
-| **[cleanclip-md](https://github.com/jntmzhang/cleanclip-md)** | Chrome / Edge Extension (MV3) | Zero `<all_urls>` host permissions, code-language & lazy-image recovery, live BPE LLM token estimator & isolated Shadow-DOM toast | [Repo & Unpacked Build](https://github.com/jntmzhang/cleanclip-md) |
-| **[devsnap](https://github.com/jntmzhang/devsnap)** | Browser Design Studio | Custom 60fps HiDPI HTML5 Canvas 2D renderer (`1x`/`2x`/`3x 4K`), Git diff `+/-` glow, `1280×640` GitHub social banners & serverless URL hash sharing | [Launch Live Studio ↗](https://jntmzhang.github.io/devsnap/) |
-| **[ai-skills](https://github.com/jntmzhang/ai-skills)** | Universal Agent Skills (`SKILL.md`) | Zero-dependency skills + deterministic CLI linters & preflight secret scanners for Antigravity, Claude Code, Codex & Cursor | `npx skills add jntmzhang/ai-skills` |
+I also built [PlaneGame](https://github.com/jntmzhang/PlaneGame), a C++17 arcade project using Windows GDI.
