@@ -29,11 +29,11 @@
   <text x="480" y="44" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fde68a">AGENT SKILLS SUITE</text>
 
   <!-- Description -->
-  <text x="24" y="104" class="sans" font-size="13.5" fill="#cbd5e1">Zero-dependency Agent Skills (SKILL.md) with deterministic validation scripts.</text>
-  <text x="24" y="126" class="sans" font-size="13.5" fill="#94a3b8">Compatible with Antigravity, Claude Code, OpenAI Codex &amp; Cursor in one command.</text>
+  <text x="24" y="104" class="sans" font-size="13.5" fill="#cbd5e1">9 categorized Agent Skills (SKILL.md) across Optics, PyTorch, LaTeX &amp; Dev.</text>
+  <text x="24" y="126" class="sans" font-size="13.5" fill="#94a3b8">Zero-dependency CLI calculators &amp; linters for Antigravity, Claude Code &amp; Codex.</text>
 
   <!-- Highlight Metric -->
-  <text x="24" y="156" class="mono" font-size="11.5" fill="#fbbf24">🛠️ repo-craft  •  🎨 svg-card-craft  •  ⚒️ skill-smith  •  🔒 Secret scanner</text>
+  <text x="24" y="156" class="mono" font-size="11.5" fill="#fbbf24">🔬 Wave Optics  •  🤖 PyTorch VRAM  •  📄 LaTeX/Papers  •  🛠️ Repo Craft</text>
 
   <!-- Tech Stack Pills -->
   <g transform="translate(24, 173)">
